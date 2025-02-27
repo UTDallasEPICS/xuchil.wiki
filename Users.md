@@ -1,4 +1,5 @@
 # Database
+User Table
 - user_id: Primary Key
 - username: Username
 - password: Hashed Password
