@@ -13,11 +13,6 @@ Task Table
 - end_date: End Date
 - end_time: End Time
 - notes: Notes made
-
-Product Table
-- product_id: Primary key
-- category: Flour/Cookies/Beans/Coffee Substitute
-- name: Product Name
 # API
 `GET /api/tasks`\
 Get data on tasks\
@@ -37,9 +32,3 @@ Create task
 
 `PUT /api/tasks/{id}`\
 Update specific task
-
-`GET /api/products`\
-Get all product data
-
-`GET /api/products/{id}`\
-Get specific product data
