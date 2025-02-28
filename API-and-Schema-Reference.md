@@ -7,6 +7,7 @@ User Table
 - role: worker/admin
 - email: user email
 - phoneno: user phone number
+
 ## API
 `GET /api/users`\
 Get all user data
@@ -55,6 +56,7 @@ Task Table
 - start_timestamp: start date and time
 - end_timestamp: end date and time
 - notes: observations made
+
 ## API
 `GET /api/tasks`\
 Get all task data\
@@ -63,8 +65,9 @@ Get all task data\
 |-|-|
 | product | filter by product id |
 | worker | filter by worker id |
-| since | filter by start timestamps at or after *since* |
-| until | filter by end dates at or before *until* |
+| status | filter by status |
+| since | filter out start timestamps before *since* |
+| until | filter out end timestamps after *until* |
 
 `GET /api/tasks/{id}`\
 Get specific task data
@@ -81,6 +84,7 @@ Inventory Table
 - product_id: product counted (references Product), doubles as primary key
 - quantity: quantity of product available in kg
 - threshold: threshold which product quantity should be kept above
+
 ## API
 `GET /api/inventory`\
 Get all inventory data
@@ -104,9 +108,16 @@ Order Table
 - delivery_method: personal/mail
 - delivery_status: pending/done
 - products_ordered: array of product_id and quantities ordered
+
 ## API
 `GET /api/orders`\
-Get all order data
+Get all order data\
+**Query String Params**
+| Field | Description |
+|-|-|
+| status | filter by delivery status |
+| since | filter out delivery dates before *since* |
+| until | filter out delivery dates after *until* |
 
 `GET /api/orders/{id}`\
 Get specific order data
