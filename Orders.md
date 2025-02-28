@@ -8,8 +8,8 @@ Order Table
 - delivery_status: pending/done
 
 OrderedProduct Table
-- order_id: order including product
-- product_id: product being ordered
+- order_id: order including product (references Order)
+- product_id: product being ordered (references Product)
 - quantity: quantity of product in order
 # API
 `GET /api/orders`\
