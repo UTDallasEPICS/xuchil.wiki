@@ -20,7 +20,7 @@ Product Table
 # API
 `GET /api/tasks`\
 Get data on tasks\
-*Query String Params*
+**Query String Params**
 | Field | Description |
 |-|-|
 | product | filter by product id |
