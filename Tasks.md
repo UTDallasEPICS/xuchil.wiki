@@ -7,7 +7,7 @@ Task Table
 - input_weight: Weight of input in kg
 - output_weight: Weight of output in kg
 - loss_weight: Weight of loss in kg
-- status: Completion Status specified as progressing/paused/done
+- status: progressing/paused/done
 - start_timestamp: Start Date and time
 - end_timestamp: End Date and Time
 - notes: Notes made
