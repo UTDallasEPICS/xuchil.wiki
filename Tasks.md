@@ -1,16 +1,16 @@
 # Database
 Task Table
-- log_id: Primary key
-- worker_id: Worker doing task (references User)
-- product_id: Product to be made (references Product)
-- activity: Activity type
-- input_weight: Weight of input in kg
-- output_weight: Weight of output in kg
-- loss_weight: Weight of loss in kg
+- log_id: primary key
+- worker_id: worker doing task (references User)
+- product_id: product to be made (references Product)
+- activity: activity type
+- input_weight: weight of input in kg
+- output_weight: weight of output in kg
+- loss_weight: weight of loss in kg
 - status: progressing/paused/done
-- start_timestamp: Start Date and time
-- end_timestamp: End Date and Time
-- notes: Notes made
+- start_timestamp: start date and time
+- end_timestamp: end date and time
+- notes: observations made
 # API
 `GET /api/tasks`\
 Get all task data\
