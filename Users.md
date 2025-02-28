@@ -20,5 +20,8 @@ Register new user
 `PUT /api/users/{id}`\
 Update data on specific user
 
+`DELETE /api/users/{id}`\
+Delete specific user
+
 `POST /api/login`\
 Login to application, JSON Web Token sent back.
