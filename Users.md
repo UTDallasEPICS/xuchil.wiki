@@ -1,11 +1,11 @@
 # Database
 User Table
-- user_id: Primary Key
-- username: Username
-- password: Hashed Password
-- role: Worker/Admin
-- email: User Email
-- phoneno: User Phoneno
+- user_id: primary key
+- username: username
+- password: hashed password
+- role: worker/admin
+- email: user email
+- phoneno: user phone number
 # API
 
 `GET /api/users`\
