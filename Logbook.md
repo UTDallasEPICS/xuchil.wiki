@@ -30,3 +30,9 @@ Get data on tasks\
 
 `GET /api/tasks/{id}`\
 Get data on specific task
+
+`POST /api/tasks/`\
+Create task
+
+`PUT /api/tasks/{id}`\
+Update specific task
