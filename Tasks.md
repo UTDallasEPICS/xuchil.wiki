@@ -13,7 +13,7 @@ Task Table
 - notes: Notes made
 # API
 `GET /api/tasks`\
-Get data on tasks\
+Get all task data\
 **Query String Params**
 | Field | Description |
 |-|-|
