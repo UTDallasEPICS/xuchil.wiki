@@ -6,6 +6,7 @@ Order Table
 - delivery_date: date to deliver on
 - delivery_method: personal/mail
 - delivery_status: pending/done
+
 OrderedProduct Table
 - order_id: order including product
 - product_id: product being ordered
