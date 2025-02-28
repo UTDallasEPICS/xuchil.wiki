@@ -9,10 +9,10 @@ User Table
 # API
 
 `GET /api/users`\
-Get data on all users
+Get all user data
 
 `GET /api/users/{id}`\
-Get data on specific user
+Get specific user data
 
 `POST /api/users`\
 Register new user
