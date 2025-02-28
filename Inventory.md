@@ -1,8 +1,8 @@
 # Database
 Inventory Table
-- product_id: Product counted (references Product), doubles as Primary key
-- quantity: Quantity of product available in kg
-- threshold: Threshold which product quantity should be kept above
+- product_id: product counted (references Product), doubles as primary key
+- quantity: quantity of product available in kg
+- threshold: threshold which product quantity should be kept above
 # API
 `GET /api/inventory`\
 Get all inventory data
