@@ -8,10 +8,8 @@ Task Table
 - output_weight: Weight of output in kg
 - loss_weight: Weight of loss in kg
 - status: Completion Status specified as progressing/paused/done
-- start_date: Start Date
-- start_time: Start Time
-- end_date: End Date
-- end_time: End Time
+- start_timestamp: Start Date and time
+- end_timestamp: End Date and Time
 - notes: Notes made
 # API
 `GET /api/tasks`\
@@ -21,8 +19,8 @@ Get data on tasks\
 |-|-|
 | product | filter by product id |
 | worker | filter by worker id |
-| since | filter by start dates at or after since |
-| until | filter by end dates at or before until |
+| since | filter by start timestamps at or after *since* |
+| until | filter by end dates at or before *until* |
 
 `GET /api/tasks/{id}`\
 Get specific task data
