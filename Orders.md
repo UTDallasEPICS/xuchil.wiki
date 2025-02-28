@@ -25,7 +25,7 @@ Create order
 Update specific order
 
 `GET /api/orders/{id}/products`\
-Get products ordered in specific order
+Get products ordered within specific order
 
 `POST /api/orders/{id}/products`\
 Add product to specific order
