@@ -13,6 +13,7 @@ Task Table
 - end_date: End Date
 - end_time: End Time
 - notes: Notes made
+
 Product Table
 - product_id: Primary key
 - category: Flour/Cookies/Beans/Coffee Substitute
