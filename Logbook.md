@@ -29,10 +29,16 @@ Get data on tasks\
 | until | filter by end dates at or before until |
 
 `GET /api/tasks/{id}`\
-Get data on specific task
+Get specific task data
 
-`POST /api/tasks/`\
+`POST /api/tasks`\
 Create task
 
 `PUT /api/tasks/{id}`\
 Update specific task
+
+`GET /api/products`\
+Get all product data
+
+`GET /api/products/{id}`\
+Get specific product data
