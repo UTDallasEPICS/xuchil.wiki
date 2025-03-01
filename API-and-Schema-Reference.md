@@ -92,7 +92,7 @@ Get all inventory data
 `GET /api/inventory/{id}`\
 Get specific inventory data
 
-`POST /api/inventory`
+`POST /api/inventory`\
 Create inventory item
 
 `PUT /api/inventory/{id}`\
