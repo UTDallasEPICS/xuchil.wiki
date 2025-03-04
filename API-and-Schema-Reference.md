@@ -1,4 +1,4 @@
-# Users
+# User
 ## Database
 User Table
 - user_id: primary key
@@ -27,7 +27,7 @@ Delete specific user
 `POST /api/login`\
 Login to application, JSON Web Token sent back.
 
-# Products
+# Product
 ## Database
 Product Table
 - product_id: primary key
@@ -42,7 +42,7 @@ Get all product data
 `GET /api/products/{id}`\
 Get specific product data
 
-# Tasks
+# Task
 ## Database
 Task Table
 - log_id: primary key
@@ -98,7 +98,7 @@ Create inventory item
 `PUT /api/inventory/{id}`\
 Update specific inventory item
 
-# Orders
+# Order
 ## Database
 Order Table
 - order_id: primary key
