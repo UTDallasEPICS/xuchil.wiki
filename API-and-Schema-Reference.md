@@ -1,7 +1,7 @@
 # User
 ## Database
 User Table
-- user_id: primary key
+- id: primary key
 - username: username
 - password: hashed password
 - role: worker/admin
@@ -30,7 +30,7 @@ Login to application, JSON Web Token sent back.
 # Product
 ## Database
 Product Table
-- product_id: primary key
+- id: primary key
 - category: flour/cookies/beans/coffee substitute
 - name: product name
 - is_end_product: whether the product is an end product or raw material/intermediate product
@@ -45,7 +45,7 @@ Get specific product data
 # Task
 ## Database
 Task Table
-- log_id: primary key
+- id: primary key
 - worker_id: worker doing task (references User)
 - product_id: product to be made (references Product)
 - activity: activity type
@@ -101,7 +101,7 @@ Update specific inventory item
 # Order
 ## Database
 Order Table
-- order_id: primary key
+- id: primary key
 - client: name of customer ordering products
 - delivery_address: address to deliver to
 - delivery_date: date to deliver on
