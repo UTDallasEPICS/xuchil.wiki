@@ -3,6 +3,7 @@
 User Table
 - id: primary key
 - username: username
+- name: full name
 - password: hashed password
 - role: worker/admin
 - email: user email
