@@ -43,6 +43,15 @@ Get all product data
 `GET /api/products/{id}`\
 Get specific product data
 
+`POST /api/products`\
+Create product
+
+`PUT /api/products/{id}`\
+Update data on specific product
+
+`DELETE /api/products/{id}`\
+Delete specific product
+
 # Task
 ## Database
 Task Table
