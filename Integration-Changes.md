@@ -1,0 +1,47 @@
+# backend changes
+## process-control
+- ProductCategory
+	- create ProductCategory table with fields:
+		- id: int
+		- name: string
+		- imageSrc: string
+	- make endpoints
+		- GET /api/products/categories/
+		- GET /api/products/categories/{id}
+		- POST /api/products/categories/
+		- PUT /api/products/categories/{id}
+		- DELETE /api/products/categories/{id}
+- Product
+	- add imageSrc field to product table
+	- add processSteps field to product table
+		- list of ProcessStep in order
+- Tasks
+	- delete activity
+	- add processStep field with processStepId FK
+- ProcessStep
+	- create ProcessStep table with fields:
+		- id: int (PK)
+		- product_id: int (FK to product)
+		- title: string
+		- description: string
+		- estimatedTime: int (minutes)
+		- hasInput: bool
+		- unit: string (kg...)
+	- make endpoints
+		- GET /api/processes/steps/
+		- GET /api/processes/steps/{id}
+		- POST /api/processes/steps/
+		- PUT /api/processes/steps/{id}
+		- DELETE /api/processes/steps/{id}
+
+# frontend translation
+- PendingTask mapping:
+	- id -> id
+	- productId -> product.categoryId
+	- productName -> product.name
+	- variantId -> productId
+	- startDate -> startTimestamp.getLocaleDateString() ???
+	- startedBy -> worker.name
+	- currentStep -> processStep.title
+	- currentStepNumber -> product.steps.indexOf(processStep.id)
+	- totalSteps: product.steps.length
