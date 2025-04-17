@@ -28,11 +28,11 @@
 		- hasInput: bool
 		- unit: string (kg...)
 	- make endpoints
-		- GET /api/processes/steps/
-		- GET /api/processes/steps/{id}
-		- POST /api/processes/steps/
-		- PUT /api/processes/steps/{id}
-		- DELETE /api/processes/steps/{id}
+		- GET /api/steps/
+		- GET /api/steps/{id}
+		- POST /api/steps/
+		- PUT /api/steps/{id}
+		- DELETE /api/steps/{id}
 
 # frontend translation
 - PendingTask mapping:
