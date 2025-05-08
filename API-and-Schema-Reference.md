@@ -1,15 +1,4 @@
 # User
-## Database
-User Table
-- id: primary key
-- username: username
-- name: full name
-- password: hashed password
-- role: worker/admin
-- email: user email
-- phoneno: user phone number
-
-## API
 `GET /api/users`\
 Get all user data
 
@@ -29,14 +18,6 @@ Delete specific user
 Login to application, JSON Web Token sent back.
 
 # Product
-## Database
-Product Table
-- id: primary key
-- category: flour/cookies/beans/coffee substitute
-- name: product name
-- is_end_product: whether the product is an end product or raw material/intermediate product
-
-## API
 `GET /api/products`\
 Get all product data
 
@@ -53,21 +34,6 @@ Update data on specific product
 Delete specific product
 
 # Task
-## Database
-Task Table
-- id: primary key
-- worker_id: worker doing task (references User)
-- product_id: product to be made (references Product)
-- activity: activity type
-- input_weight: weight of input in kg
-- output_weight: weight of output in kg
-- loss_weight: weight of loss in kg
-- status: progressing/paused/done
-- start_timestamp: start date and time
-- end_timestamp: end date and time
-- notes: observations made
-
-## API
 `GET /api/tasks`\
 Get all task data\
 **Query String Params**
@@ -89,13 +55,6 @@ Create task
 Update specific task
 
 # Inventory
-## Database
-Inventory Table
-- product_id: product counted (references Product), doubles as primary key
-- quantity: quantity of product available in kg
-- threshold: threshold which product quantity should be kept above
-
-## API
 `GET /api/inventory`\
 Get all inventory data
 
@@ -108,18 +67,10 @@ Create inventory item
 `PUT /api/inventory/{id}`\
 Update specific inventory item
 
-# Order
-## Database
-Order Table
-- id: primary key
-- client: name of customer ordering products
-- delivery_address: address to deliver to
-- delivery_date: date to deliver on
-- delivery_method: personal/mail
-- delivery_status: pending/done
-- products_ordered: array of product_id and quantities ordered
+`DELTETE /api/inventory/{id}`\
+Delete specific inventory item
 
-## API
+# Order
 `GET /api/orders`\
 Get all order data\
 **Query String Params**
