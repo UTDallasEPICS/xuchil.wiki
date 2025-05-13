@@ -1,3 +1,5 @@
+Find all database schemes under prisma/schema.prisma
+
 # User
 `GET /api/users`\
 Get all user data
