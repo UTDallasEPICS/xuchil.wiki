@@ -104,3 +104,19 @@ Update specific cateogry
 
 `DELETE /api/products/categories/{id}`\
 Delete specific category
+
+# ProcessStep
+`GET /api/steps/`\
+Get all step data
+
+`GET /api/steps/{id}`\
+Get specific step data
+
+`POST /api/steps/`\
+Create step
+
+`PUT /api/steps/{id}`\
+Update specific step
+
+`DELETE /api/steps/{id}`\
+Delete specific step
