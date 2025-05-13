@@ -88,3 +88,19 @@ Create order
 
 `PUT /api/orders/{id}`\
 Update specific order
+
+# ProductCategory
+`GET /api/products/categories/`\
+Get all category data
+
+`GET /api/products/categories/{id}`\
+Get specific category data
+
+`POST /api/products/categories/`\
+- Create category
+
+`PUT /api/products/categories/{id}` \
+Update specific cateogry
+
+`DELETE /api/products/categories/{id}`\
+Delete specific category
