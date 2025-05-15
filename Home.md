@@ -13,7 +13,7 @@ The purpose of Xuchil is to
 - **Inventory Management:** View, add, or remove inventory (materials and products)
 - **Order Management:** View and manage current and past orders
 
-### Users/Roles
+## Users/Roles
 
 #### Worker
 - Manage inventory
