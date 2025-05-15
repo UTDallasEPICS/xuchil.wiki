@@ -48,6 +48,52 @@ The purpose of Xuchil is to
 - Log time worked
 - Check out batch post completion
 
+## User Workflows
+
+#### Worker Workflow
+1. **Log In**
+   - Enter username and password
+
+2. **Start Work**
+   - Select a product or batch to work on
+   - Start timer when beginning product and end timer upon completion
+
+3. **Manage Inventory**
+   - Update material/product quantities based on usage
+
+4. **Log Product Details**
+   - Record which product was worked on
+   - Submit any relevant batch information
+
+5. **Check Out**
+   - End the current work session
+   - Finalize and log time worked on batch
+
+6. **Edit account**
+   - Allow the user to view and edit their account details
+
+#### Manager Workflow
+1. **Log In**
+   - Enter admin credentials
+
+2. **Manage Users**
+   - Add or remove workers
+   - Assign roles and permissions
+
+3. **Review Worker Logs**
+   - View time logs per worker, per product, or per date
+   - Generate reports or export summaries for payroll
+   - Calculate and approve final pay
+
+4. **Inventory Oversight**
+   - View all inventory data
+   - Set minimum thresholds
+
+5. **Order Management**
+   - Add new production or customer orders
+   - Monitor fulfillment progress
+   - Review order history
+
 ## Third Party Integrations
 - N/A ~ this application is for internal use only
 
