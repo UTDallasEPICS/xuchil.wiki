@@ -7,6 +7,12 @@ The purpose of Xuchil is to
 - Add and remove inventory based off of incoming shipments and delivieries
 - Track and record production times that provide into how much each worker works
 
+## Functional Requirements
+- **User Authentication:** Users must be able to log in to their accounts
+- **Time Tracking:** Users can log time spent on producing products
+- **Inventory Management:** View, add, or remove inventory (materials and products)
+- **Order Management:** View and manage current and past orders
+
 ### Users/Roles
 
 #### Worker
@@ -17,7 +23,7 @@ The purpose of Xuchil is to
 
 #### Manager
 - Can check how much time each worker worked
-- Admin privledges ~ add/remove workers
+- Admin privileges ~ add/remove workers
 - Calculate pay for each worker
 - Manage inventory
 - Log products worked on
