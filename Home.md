@@ -8,10 +8,27 @@ The purpose of Xuchil is to
 - Track and record production times that provide into how much each worker works
 
 ## Functional Requirements
+
 - **User Authentication:** Users must be able to log in to their accounts
+  - Secure login with username and password
+  - Role-based access (e.g. worker, manager)
+  - Session persistence for active users
+
 - **Time Tracking:** Users can log time spent on producing products
+  - Start and stop timers for specific tasks or product batches
+  - Manual time starts, pauses, and ends for each task
+  - Associate time logs with specific users and products
+  - View summaries of time worked per day/week/batch
+
 - **Inventory Management:** View, add, or remove inventory (materials and products)
+  - Display current inventory levels for materials and finished products
+  - Update with outgoing deliveries, changes, etc.
+
 - **Order Management:** View and manage current and past orders
+  - List current production orders and their statuses
+  - View detailed history of fulfilled orders
+  - Add new customer or internal orders to the system
+  - Track order fulfillment progress and completion dates
 
 ## Users/Roles
 
