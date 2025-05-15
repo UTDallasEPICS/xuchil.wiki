@@ -22,6 +22,7 @@ The purpose of Xuchil is to
 
 - **Inventory Management:** View, add, or remove inventory (materials and products)
   - Display current inventory levels for materials and finished products
+  - Set minimum thresholds to keep the product/material quantity above
   - Update with outgoing deliveries, changes, etc.
 
 - **Order Management:** View and manage current and past orders
