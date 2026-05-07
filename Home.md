@@ -18,7 +18,11 @@ The purpose of Xuchil is to
   - Start and stop timers for specific tasks or product batches
   - Manual time starts, pauses, and ends for each task
   - Associate time logs with specific users and products
-  - View summaries of time worked per day/week/batch
+  - View summaries of time worked per month
+  - View statistic of average time per process 
+  - View user productivity of tasks completed
+  - View status of all active user tasks ie. not started, pending, and completed
+  - Receive excel report of total time tracked per user
 
 #### Inventory Management
   - Display current inventory levels for materials and finished products
@@ -30,6 +34,8 @@ The purpose of Xuchil is to
   - View detailed history of fulfilled orders
   - Add new customer or internal orders to the system
   - Track order fulfillment progress and completion dates
+  - View analytics of number of orders by day, week, and month
+  - View 4 most popular products 
 
 ## Users/Roles
 
@@ -55,6 +61,7 @@ The purpose of Xuchil is to
    - Enter username and password
 
 2. **Start Work**
+   - View statistics of average time taken per process
    - Select a product or batch to work on
    - Start timer when beginning product and end timer upon completion
 
@@ -62,6 +69,8 @@ The purpose of Xuchil is to
    - Update material/product quantities based on usage
 
 4. **Log Product Details**
+   - View time productivity chart
+   - View summary chart of active tasks status
    - Record which product was worked on
    - Submit any relevant batch information
 
@@ -72,6 +81,7 @@ The purpose of Xuchil is to
 6. **Edit account**
    - Allow the user to view and edit their account details
 
+
 #### Manager Workflow
 1. **Log In**
    - Enter admin credentials
@@ -81,6 +91,7 @@ The purpose of Xuchil is to
    - Assign roles and permissions
 
 3. **Review Worker Logs**
+   - View statistics of productivity and active tasks for all users
    - View time logs per worker, per product, or per date
    - Generate reports or export summaries for payroll
    - Calculate and approve final pay
@@ -94,6 +105,9 @@ The purpose of Xuchil is to
    - Monitor fulfillment progress
    - Review order history
 
+6. **Receive report**
+   - List of user clocked time with salaries on weekly basis
+
 ## Third Party Integrations
 - N/A ~ this application is for internal use only
 
@@ -104,3 +118,6 @@ The purpose of Xuchil is to
 
 ## Deployment Notes 
 - When this project is ready to be deployed it will be deployed on Xuchil's local server
+
+## Migration scripts
+- N/A ~ this application does not import any data from existing system 
