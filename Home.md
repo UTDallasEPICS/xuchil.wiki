@@ -35,7 +35,29 @@ The purpose of Xuchil is to
   - Add new customer or internal orders to the system
   - Track order fulfillment progress and completion dates
   - View analytics of number of orders by day, week, and month
-  - View 4 most popular products 
+  - View 4 most popular products
+
+#### Shift Attendance
+
+- Clock in and clock out to track overall worker shifts independently of production tasks
+- View current shifts and attendance history
+- Calculate daily and weekly attendance hours
+- Allow administrators to view, filter, and correct worker attendance records
+- Maintain an audit trail of attendance corrections
+
+#### Attendance and Activity Comparison
+
+- Compare recorded shift attendance with production activity time
+- Calculate total attendance, recorded activity, and unallocated time
+- Prevent double-counting overlapping activity intervals
+- Flag incomplete records and activities outside recorded shifts
+- View attendance and activity comparisons by worker and reporting period
+
+#### Annual PDF Reports
+
+- Generate and download annual PDF reports for a selected year
+- Calculate and format report data based on the established annual report design
+- Include financial, wholesale/resale, and kit information as data collection is implemented 
 
 ## Users/Roles
 
