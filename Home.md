@@ -59,6 +59,13 @@ The purpose of Xuchil is to
 - Calculate and format report data based on the established annual report design
 - Include financial, wholesale/resale, and kit information as data collection is implemented 
 
+#### Analytics Page
+
+- View delivered order totals, average orders per day, an orders-over-time bar chart and top-selling products, filtered by today, week or month
+- View current task counts by status (not started, in progress, paused, done, skipped), with an admin filter by worker and a personal view for workers
+- Calculate total production, waste and waste percentage per product, and flag finished batches missing weight or waste data
+- View items expiring soon and items low on stock, with a popup list for each
+
 ## Users/Roles
 
 #### Worker
